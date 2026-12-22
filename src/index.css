@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  body { @apply bg-background text-ink font-body; overflow-x: hidden; }
+  ::selection { background-color: #4ADE80; color: #060807; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: #0A0D0B; }
+  ::-webkit-scrollbar-thumb { background: #1E2A22; }
+  ::-webkit-scrollbar-thumb:hover { background: #4ADE80; }
+}
+
+@layer components {
+  /* dithered halftone glow, like the reference's green clouds */
+  .dither-glow {
+    background-image: radial-gradient(rgba(74, 222, 128, 0.55) 1px, transparent 1.4px);
+    background-size: 5px 5px;
+    -webkit-mask-image: radial-gradient(ellipse at center, #000 0%, transparent 70%);
+    mask-image: radial-gradient(ellipse at center, #000 0%, transparent 70%);
+  }
+  .glass { background: rgba(10, 13, 11, 0.78); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+  .card { @apply bg-surface/90 border border-divider transition-colors duration-300; }
+  .card:hover { border-color: rgba(74, 222, 128, 0.45); }
+  .tag { @apply inline-flex items-center gap-1.5 font-mono text-[11px] px-2 py-0.5 border; }
+  .btn-lime { @apply inline-flex items-center justify-center gap-2 bg-lime text-deep font-semibold px-6 py-3.5 transition; }
+  .btn-lime:hover { box-shadow: 0 0 0 3px rgba(198, 255, 77, 0.25), 0 0 30px rgba(198, 255, 77, 0.35); transform: translateY(-1px); }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 bg-raised border border-divider text-ink font-medium px-6 py-3.5 transition; }
+  .btn-ghost:hover { border-color: rgba(74, 222, 128, 0.5); color: #4ADE80; }
+  .eyebrow { @apply font-mono text-xs uppercase tracking-[0.25em] text-primary; }
+  .grid-lines {
+    background-image: linear-gradient(rgba(74, 222, 128, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(74, 222, 128, 0.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}
