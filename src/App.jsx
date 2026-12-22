@@ -25,6 +25,9 @@ import {
 
 gsap.registerPlugin(ScrollTrigger)
 
+// Base path for files in /public ("/" locally and on Vercel, "/portfolio/" on GitHub Pages)
+const B = import.meta.env.BASE_URL
+
 /* ================================================================
    CONTENT: edit everything about the site here
 ================================================================ */
@@ -33,8 +36,8 @@ const PROFILE = {
   short: 'Wina',
   email: 'syazwiiena@gmail.com',
   linkedin: 'https://www.linkedin.com/in/nur-syazwina-ismahadi-178675369/',
-  cv: '/Nur-Syazwina-CV.pdf',
-  photo: '/me.jpg',
+  cv: B + 'Nur-Syazwina-CV.pdf',
+  photo: B + 'me.jpg',
   cgpa: '3.90',
 }
 
@@ -82,7 +85,7 @@ const PROJECTS = [
     name: 'HalalLoop',
     tagline: 'Shared halal-certified lorries for small exporters, with a verifiable Halal Passport.',
     from: 'Young CEO Challenge 2026 (Champion) → Shark Tank IIUM → Venture Grand Prix',
-    image: '/projects/halalloop.jpg',
+    image: B + 'projects/halalloop.jpg',
     url: 'https://sazweena.github.io/halalloop/',
     status: 'live',
     tags: ['Web app', '3D tracking', 'Unit economics'],
@@ -92,7 +95,7 @@ const PROJECTS = [
     name: 'Teduh',
     tagline: 'Planner that shows developers which streets need shade and safe crossings first.',
     from: 'Sime Darby Property Hackathon 2026 · Top 13 of 467',
-    image: '/projects/teduh.jpg',
+    image: B + 'projects/teduh.jpg',
     url: 'https://sazweena.github.io/teduh-demo/',
     video: 'pJb25ClTzSk',
     status: 'live',
@@ -102,7 +105,7 @@ const PROJECTS = [
     name: 'Care Connect',
     tagline: 'One personal info pack for every disrupted passenger: told early, rebooked, cared for.',
     from: 'MAG Business Case Challenge 2026',
-    image: '/projects/careconnect.jpg',
+    image: B + 'projects/careconnect.jpg',
     video: '70B2W1h3X2w',
     status: 'demo',
     tags: ['Aviation', 'CX', 'App mock-up'],
@@ -111,7 +114,7 @@ const PROJECTS = [
     name: 'Honeypot: Factory Guardian',
     tagline: 'AI agents that slip known-fake certificates in to test whether factory checkers catch them.',
     from: 'Sunway x Kiro Cybersecurity Hackathon 2026',
-    image: '/projects/honeypot.jpg',
+    image: B + 'projects/honeypot.jpg',
     video: 'V6Fud2qAS-U',
     status: 'demo',
     tags: ['Cybersecurity', 'AI agents', 'Simulation'],
@@ -120,7 +123,7 @@ const PROJECTS = [
     name: 'Satu Langkah',
     tagline: 'KSSR word app with Cil si Kancil for autistic pupils, Standard 1–3.',
     from: 'Festival of Idea 2026 · Innovation Challenge',
-    image: '/projects/satulangkah.jpg',
+    image: B + 'projects/satulangkah.jpg',
     url: 'https://sazweena.github.io/satu-langkah/',
     status: 'live',
     tags: ['Edutainment', 'Accessibility', 'App'],
@@ -129,7 +132,7 @@ const PROJECTS = [
     name: 'ScamBoo',
     tagline: 'Helps older adults recognise scam calls and reach family or NSRC 997.',
     from: 'Dormathon Hack 2026',
-    image: '/projects/scamboo.jpg',
+    image: B + 'projects/scamboo.jpg',
     status: 'demo',
     tags: ['Scam safety', 'Bilingual', 'Prototype'],
   },
@@ -137,7 +140,7 @@ const PROJECTS = [
     name: 'shOpKU',
     tagline: 'Marketplace prototype for products and services from OKU entrepreneurs.',
     from: 'UKM course project',
-    image: '/projects/shopku.jpg',
+    image: B + 'projects/shopku.jpg',
     url: 'https://sazweena.github.io/shopku/',
     status: 'live',
     tags: ['Marketplace', 'Inclusion', 'Web'],
@@ -146,7 +149,7 @@ const PROJECTS = [
     name: 'CityScape',
     tagline: 'Premium animated website for a landscaping company.',
     from: 'Client-style website build',
-    image: '/projects/cityscape.jpg',
+    image: B + 'projects/cityscape.jpg',
     url: 'https://cityscapers-omega.vercel.app/',
     status: 'live',
     tags: ['Website', 'React', 'GSAP'],
@@ -225,25 +228,25 @@ const JOURNEY = [
 ]
 
 const MOMENTS = [
-  { src: '/photos/sime-darby.jpg', caption: 'Sime Darby Property Universities Hackathon 2026 · Top 13 of 467' },
-  { src: '/photos/lse-elf.jpg', caption: '2nd Runner-Up · LSE Economic Leadership Forum 2026' },
-  { src: '/photos/mastercard.jpg', caption: 'Mastercard Future Advisors Challenge 2026' },
-  { src: '/photos/team-selfie.jpg', caption: 'With the team', wide: true },
-  { src: '/photos/axiata.jpg', caption: 'Axiata Foundation' },
-  { src: '/photos/axiata-hq.jpg', caption: 'At Axiata HQ', wide: true },
-  { src: '/photos/speaking.jpg', caption: 'On stage, speaking' },
-  { src: '/photos/ey-cohort.jpg', caption: 'EY Campus Champ cohort' },
-  { src: '/photos/case-day.jpg', caption: 'Competition day' },
-  { src: '/photos/friends.jpg', caption: 'Case competition friends', wide: true },
+  { src: B + 'photos/sime-darby.jpg', caption: 'Sime Darby Property Universities Hackathon 2026 · Top 13 of 467' },
+  { src: B + 'photos/lse-elf.jpg', caption: '2nd Runner-Up · LSE Economic Leadership Forum 2026' },
+  { src: B + 'photos/mastercard.jpg', caption: 'Mastercard Future Advisors Challenge 2026' },
+  { src: B + 'photos/team-selfie.jpg', caption: 'With the team', wide: true },
+  { src: B + 'photos/axiata.jpg', caption: 'Axiata Foundation' },
+  { src: B + 'photos/axiata-hq.jpg', caption: 'At Axiata HQ', wide: true },
+  { src: B + 'photos/speaking.jpg', caption: 'On stage, speaking' },
+  { src: B + 'photos/ey-cohort.jpg', caption: 'EY Campus Champ cohort' },
+  { src: B + 'photos/case-day.jpg', caption: 'Competition day' },
+  { src: B + 'photos/friends.jpg', caption: 'Case competition friends', wide: true },
 ]
 
 const CERTS = [
-  { src: '/certs/axiata-uldp-top25.jpg', title: 'Top 25 Performers · Axiata ULDP 2026' },
-  { src: '/certs/talentbank-top40.jpg', title: 'Top 40 Finalist · Talentbank Boardroom Challenge 2025' },
-  { src: '/certs/sls-achievement.jpg', title: 'Certificate of Achievement · Strategic Leadership Summit 2026' },
-  { src: '/certs/umes-2026.jpg', title: 'UM Economics Summit 2026' },
-  { src: '/certs/sunway-planetary-health.jpg', title: 'Rapporteur · Sunway Planetary Health Short Course' },
-  { src: '/certs/asian-consulting-conference.jpg', title: 'Asian Consulting Conference 2025' },
+  { src: B + 'certs/axiata-uldp-top25.jpg', title: 'Top 25 Performers · Axiata ULDP 2026' },
+  { src: B + 'certs/talentbank-top40.jpg', title: 'Top 40 Finalist · Talentbank Boardroom Challenge 2025' },
+  { src: B + 'certs/sls-achievement.jpg', title: 'Certificate of Achievement · Strategic Leadership Summit 2026' },
+  { src: B + 'certs/umes-2026.jpg', title: 'UM Economics Summit 2026' },
+  { src: B + 'certs/sunway-planetary-health.jpg', title: 'Rapporteur · Sunway Planetary Health Short Course' },
+  { src: B + 'certs/asian-consulting-conference.jpg', title: 'Asian Consulting Conference 2025' },
 ]
 
 const SERVICES = [
